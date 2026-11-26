@@ -13,7 +13,7 @@ const messenger = require("./messenger");
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = "127.0.0.1";
+const HOST = "0.0.0.0";
 const APPSTATE_PATH = path.join(
   process.env.HOME || require("os").homedir(),
   ".quasar-messenger",
